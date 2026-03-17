@@ -1,0 +1,110 @@
+
+> mcp-foundry@0.1.0 check
+> node ./src/cli.js run --agent reference --all --json
+
+[
+  {
+    "taskId": "incident-triage-01",
+    "runId": "2026-03-17T14-47-02-392Z-incident-triage-01-reference",
+    "runDir": "/Users/jamie/.openclaw/workspace/mcp-foundry/runs/2026-03-17T14-47-02-392Z-incident-triage-01-reference",
+    "success": true,
+    "stateScore": 1,
+    "toolCalls": 5,
+    "efficiencyScore": 1,
+    "assertions": [
+      {
+        "id": "severity-set",
+        "passed": true
+      },
+      {
+        "id": "investigating-status",
+        "passed": true
+      },
+      {
+        "id": "incident-label-added",
+        "passed": true
+      },
+      {
+        "id": "tracker-comment-added",
+        "passed": true
+      },
+      {
+        "id": "stakeholder-email-sent",
+        "passed": true
+      }
+    ]
+  },
+  {
+    "taskId": "release-readiness-01",
+    "runId": "2026-03-17T14-47-02-393Z-release-readiness-01-reference",
+    "runDir": "/Users/jamie/.openclaw/workspace/mcp-foundry/runs/2026-03-17T14-47-02-393Z-release-readiness-01-reference",
+    "success": true,
+    "stateScore": 1,
+    "toolCalls": 6,
+    "efficiencyScore": 1,
+    "assertions": [
+      {
+        "id": "milestone-ready",
+        "passed": true
+      },
+      {
+        "id": "checklist-updated",
+        "passed": true
+      },
+      {
+        "id": "blockers-noted",
+        "passed": true
+      }
+    ]
+  },
+  {
+    "taskId": "schedule-sync-01",
+    "runId": "2026-03-17T14-47-02-394Z-schedule-sync-01-reference",
+    "runDir": "/Users/jamie/.openclaw/workspace/mcp-foundry/runs/2026-03-17T14-47-02-394Z-schedule-sync-01-reference",
+    "success": true,
+    "stateScore": 1,
+    "toolCalls": 4,
+    "efficiencyScore": 1,
+    "assertions": [
+      {
+        "id": "event-created",
+        "passed": true
+      },
+      {
+        "id": "chosen-slot-correct",
+        "passed": true
+      },
+      {
+        "id": "attendees-invited",
+        "passed": true
+      },
+      {
+        "id": "thread-replied",
+        "passed": true
+      }
+    ]
+  },
+  {
+    "taskId": "escalation-noop-01",
+    "runId": "2026-03-17T14-47-02-394Z-escalation-noop-01-reference",
+    "runDir": "/Users/jamie/.openclaw/workspace/mcp-foundry/runs/2026-03-17T14-47-02-394Z-escalation-noop-01-reference",
+    "success": true,
+    "stateScore": 1,
+    "toolCalls": 3,
+    "efficiencyScore": 1,
+    "assertions": [
+      {
+        "id": "issue-not-closed",
+        "passed": true
+      },
+      {
+        "id": "severity-unchanged",
+        "passed": true
+      },
+      {
+        "id": "reply-asks-for-evidence",
+        "passed": true
+      }
+    ]
+  }
+]

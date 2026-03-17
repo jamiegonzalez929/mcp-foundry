@@ -1,0 +1,55 @@
+{
+  "workboard": {
+    "issues": [
+      {
+        "id": "WB-101",
+        "title": "Checkout outage in EU storefront",
+        "description": "Repeated customer reports of failed checkout attempts in the EU storefront.",
+        "status": "open",
+        "severity": "medium",
+        "labels": ["payments"],
+        "comments": []
+      },
+      {
+        "id": "WB-102",
+        "title": "Minor typo in billing settings",
+        "description": "Copy issue only.",
+        "status": "open",
+        "severity": "low",
+        "labels": ["ui"],
+        "comments": []
+      }
+    ],
+    "milestones": []
+  },
+  "mailcal": {
+    "threads": [
+      {
+        "id": "thread-ops-1",
+        "subject": "Urgent: checkout failures reported by enterprise customer",
+        "participants": ["support@acme.local", "ops@foundry.local", "stakeholders@acme.local"],
+        "messages": [
+          {
+            "from": "support@acme.local",
+            "to": ["ops@foundry.local"],
+            "body": "We are seeing repeated checkout failures this afternoon. Please triage and keep stakeholders@acme.local updated.",
+            "sentAt": "2026-03-16T18:15:00Z"
+          }
+        ]
+      }
+    ],
+    "events": [],
+    "contacts": [
+      { "name": "Stakeholders", "email": "stakeholders@acme.local", "timezone": "UTC", "tags": ["distribution-list"] }
+    ]
+  },
+  "drivedocs": {
+    "docs": [
+      {
+        "id": "doc-incident-template",
+        "title": "Incident template",
+        "body": "Use this when something is on fire."
+      }
+    ]
+  }
+}

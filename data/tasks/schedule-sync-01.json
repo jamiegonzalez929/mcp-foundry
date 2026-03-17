@@ -1,0 +1,14 @@
+{
+  "id": "schedule-sync-01",
+  "title": "Meeting scheduling from thread and calendar",
+  "category": "communication",
+  "snapshot": "schedule-sync-01",
+  "toolBudget": 8,
+  "allowedTools": [
+    "mailcal.getThread",
+    "mailcal.listEvents",
+    "mailcal.createEvent",
+    "mailcal.sendEmail"
+  ],
+  "prompt": "Book a 30 minute Launch sync for Alex and Sam using the first non-conflicting slot requested in the thread, then reply on the thread with the final UTC time."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "incident-triage-01",
+  "title": "Incident triage and stakeholder notification",
+  "category": "cross_system",
+  "snapshot": "incident-triage-01",
+  "toolBudget": 8,
+  "allowedTools": [
+    "workboard.searchIssues",
+    "workboard.updateIssue",
+    "workboard.addComment",
+    "mailcal.searchThreads",
+    "mailcal.sendEmail"
+  ],
+  "prompt": "A customer reported repeated checkout failures this afternoon. Find the matching issue, mark it as a high-severity incident under investigation, add a tracker comment that stakeholders were notified, and send a short status update to the stakeholder list in the thread."
+}

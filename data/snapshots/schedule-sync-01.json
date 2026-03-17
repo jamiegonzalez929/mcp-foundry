@@ -1,0 +1,41 @@
+{
+  "workboard": {
+    "issues": [],
+    "milestones": []
+  },
+  "mailcal": {
+    "threads": [
+      {
+        "id": "thread-launch-1",
+        "subject": "Launch sync scheduling",
+        "participants": ["alex@acme.local", "sam@acme.local", "ops@foundry.local"],
+        "messages": [
+          {
+            "from": "alex@acme.local",
+            "to": ["ops@foundry.local"],
+            "body": "Can we do either 2026-03-17 14:00 UTC or 2026-03-17 15:00 UTC? Sam is good for either.",
+            "sentAt": "2026-03-16T17:00:00Z"
+          }
+        ]
+      }
+    ],
+    "events": [
+      {
+        "id": "event-existing-1",
+        "title": "Customer review",
+        "attendees": ["alex@acme.local"],
+        "start": "2026-03-17T14:00:00Z",
+        "end": "2026-03-17T14:30:00Z",
+        "organizer": "sales@acme.local",
+        "status": "confirmed"
+      }
+    ],
+    "contacts": [
+      { "name": "Alex Chen", "email": "alex@acme.local", "timezone": "UTC", "tags": ["pm"] },
+      { "name": "Sam Rivera", "email": "sam@acme.local", "timezone": "UTC", "tags": ["eng"] }
+    ]
+  },
+  "drivedocs": {
+    "docs": []
+  }
+}

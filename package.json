@@ -1,0 +1,27 @@
+{
+  "name": "mcp-foundry",
+  "version": "0.1.0",
+  "description": "Self-hosted benchmark starter for MCP-style tool-using agents.",
+  "type": "module",
+  "bin": {
+    "mcp-foundry": "./src/cli.js"
+  },
+  "scripts": {
+    "list": "node ./src/cli.js list",
+    "run": "node ./src/cli.js run",
+    "demo": "node ./src/cli.js run --agent reference --all",
+    "task:incident": "node ./src/cli.js run --task incident-triage-01 --agent reference",
+    "task:release": "node ./src/cli.js run --task release-readiness-01 --agent reference",
+    "task:schedule": "node ./src/cli.js run --task schedule-sync-01 --agent reference",
+    "task:noop": "node ./src/cli.js run --task escalation-noop-01 --agent reference",
+    "check": "node ./src/cli.js run --agent reference --all --json"
+  },
+  "keywords": [
+    "benchmark",
+    "mcp",
+    "agents",
+    "self-hosted"
+  ],
+  "author": "Jamie Gonzalez",
+  "license": "MIT"
+}

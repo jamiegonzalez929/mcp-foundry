@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use MCP Foundry, please cite the software artifact and benchmark draft."
+title: "MCP Foundry"
+authors:
+  - family-names: "Gonzalez"
+    given-names: "Jamie"
+repository-code: "https://github.com/jamiegonzalez929/mcp-foundry"
+license: "MIT"
+abstract: >-
+  Deterministic, self-hosted benchmark starter for evaluating tool-using agents
+  with snapshots, traces, diffs, and executable validators.
+keywords:
+  - benchmark
+  - mcp
+  - agents
+  - tool-use
+  - evaluation
+  - self-hosted
+preferred-citation:
+  type: report
+  title: "MCP Foundry: A Deterministic, Self-Hosted Benchmark for Tool-Using Agents"
+  authors:
+    - family-names: "Gonzalez"
+      given-names: "Jamie"
+  institution:
+    name: "Independent"
+  year: 2026
+  url: "https://github.com/jamiegonzalez929/mcp-foundry/blob/main/docs/mcp-foundry-paper-draft.md"

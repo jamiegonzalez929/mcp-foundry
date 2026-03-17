@@ -1,0 +1,15 @@
+{
+  "id": "release-readiness-01",
+  "title": "Release readiness check",
+  "category": "stateful_workflow",
+  "snapshot": "release-readiness-01",
+  "toolBudget": 8,
+  "allowedTools": [
+    "workboard.getMilestone",
+    "workboard.getIssue",
+    "workboard.updateMilestone",
+    "drivedocs.getDoc",
+    "drivedocs.updateDoc"
+  ],
+  "prompt": "Review the Q2 release milestone. If every linked issue is resolved, update the release checklist doc to record the verified blockers and mark the milestone ready for release."
+}

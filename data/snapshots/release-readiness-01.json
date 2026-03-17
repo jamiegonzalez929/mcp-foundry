@@ -1,0 +1,46 @@
+{
+  "workboard": {
+    "issues": [
+      {
+        "id": "WB-201",
+        "title": "Fix launch blocker in auth flow",
+        "description": "Resolved and verified.",
+        "status": "resolved",
+        "severity": "high",
+        "labels": ["release-blocker"],
+        "comments": []
+      },
+      {
+        "id": "WB-202",
+        "title": "Repair import job race condition",
+        "description": "Resolved and verified.",
+        "status": "resolved",
+        "severity": "high",
+        "labels": ["release-blocker"],
+        "comments": []
+      }
+    ],
+    "milestones": [
+      {
+        "id": "ms-q2",
+        "title": "Q2 release",
+        "status": "in_review",
+        "issueIds": ["WB-201", "WB-202"]
+      }
+    ]
+  },
+  "mailcal": {
+    "threads": [],
+    "events": [],
+    "contacts": []
+  },
+  "drivedocs": {
+    "docs": [
+      {
+        "id": "doc-release-checklist",
+        "title": "Release checklist",
+        "body": "# Release checklist\n- Smoke tests complete: yes\n- Rollback owner assigned: yes"
+      }
+    ]
+  }
+}
